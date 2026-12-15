@@ -1,8 +1,12 @@
 const express = require("express");
+const connectDatabase = require("./database_conne");
+
+const posts = require("./posts_schema");
 const app = express();
+
 app.use(express.json());
 
-const posts = [];
+
 let nextPostId = 1;
 
 function isValidText(text){
