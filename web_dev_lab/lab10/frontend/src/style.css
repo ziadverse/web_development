@@ -1,0 +1,43 @@
+:root {
+  color-scheme: light dark;
+  font-family: system-ui, sans-serif;
+}
+
+main {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 0 16px;
+}
+
+form {
+  display: grid;
+  gap: 8px;
+}
+
+input,
+textarea,
+button {
+  font: inherit;
+  padding: 8px 12px;
+}
+
+button {
+  margin-right: 8px;
+  cursor: pointer;
+}
+
+article {
+  border: 1px solid #8886;
+  border-radius: 8px;
+  padding: 16px;
+  margin-top: 16px;
+  overflow-wrap: anywhere;
+}
+
+h2 {
+  margin: 0;
+}
+
+.error {
+  color: #d33;
+}
